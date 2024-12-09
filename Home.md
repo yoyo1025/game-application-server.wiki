@@ -13,8 +13,7 @@ bugfix | 開発中に見つけたバグを修正する | develop | develop
 
 ### 運用方針
 - Issueごとにブランチを作成する
-- 基本的にdevelopブランチから派生させる(派生させる前にgit pull origin developを忘れないように注意)
-- 
+- 基本的にdevelopブランチから派生させる(派生させる前に`git pull origin develop`を忘れないように注意)
 
 ## 実装ルール
 - コメントを詳しく
@@ -22,3 +21,4 @@ bugfix | 開発中に見つけたバグを修正する | develop | develop
 - そのIssueの目的となる実装・修正のみを行う
 
 ## レビュールール
+誰かにレビューを依頼して承認されればmergeできる
