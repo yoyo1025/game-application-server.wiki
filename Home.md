@@ -49,6 +49,7 @@
      ```
    - **プロパティ管理:** `application.yml`を活用して設定値を管理する。
    - **依存関係:** 不要な依存関係は避け、必要に応じて`pom.xml`を明確に整理する。
+   - `game-application-server\src\test\java\com\example\game_application_server`下にテストを作成する。
 
 ---
 
